@@ -18,6 +18,7 @@
 # Example: Atheist|A person who does not believe in God|नास्तिक|person
 
 [idioms]
+A drop in the ocean|A very small part of what is needed|ऊँट के मुँह में जीरा|His gift was only a drop in the ocean.
 # idiom|meaning|Hindi|example
 # Example: Call it a day|To stop working for the day|दिन का काम समाप्त करना|We were tired, so we decided to call it a day.
 
