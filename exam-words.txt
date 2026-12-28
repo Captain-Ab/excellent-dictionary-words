@@ -1,0 +1,45 @@
+# Excellent Dictionary: online exam words
+#
+# HOW TO USE THIS FILE
+#   Add a line under the right heading. Put | between the parts. Use one line for each entry.
+#   To change an entry that is already in the app, write its full line again with the change.
+#   To remove an entry, write a minus sign and the entry, for example: -abate
+#   Lines that start with # are notes. The app ignores them.
+#   Keep the headings in [square brackets] as they are.
+#   If a line has a mistake, the app skips that line and still uses the others.
+
+[words]
+# word|noun, verb or adjective|meaning|Hindi|synonyms|antonyms|example with the word in it|S, B or SB
+# S = SSC, B = Bank, SB = both. Put commas between synonyms. Synonyms or antonyms may be left empty.
+# Example: abate|verb|to become less strong|कम होना|subside, lessen|intensify, increase|The storm will abate by evening.|SB
+
+[one_word]
+# word|description|Hindi|person, job, fear, killing, rule, study, place, writing, quality or idea
+# Example: Atheist|A person who does not believe in God|नास्तिक|person
+
+[idioms]
+# idiom|meaning|Hindi|example
+# Example: Call it a day|To stop working for the day|दिन का काम समाप्त करना|We were tired, so we decided to call it a day.
+
+[phrasal_verbs]
+# phrasal verb|meaning|Hindi|example
+# Example: Back out|To withdraw from a promise|वादे से मुकरना|He agreed to help but backed out at the last minute.
+
+[confusing_words]
+# right word|meaning|confused with|its meaning|sentence with _ where the right word belongs
+# Example: accept|to agree to take|except|leaving out|Please _ my sincere apologies.
+
+[spellings]
+# correct|wrong|wrong|wrong
+# Example: Accommodation|Accomodation|Acommodation|Accommodetion
+
+[usage]
+# word|correct sentence|wrong sentence|wrong sentence|wrong sentence
+
+[word_swap]
+# correct sentence with four [marked] words|the two positions the quiz swaps
+# Example: The [bank] offers [loans] to small [farmers] at a low rate of [interest].|1-4
+
+[related]
+# Entries on one line are close in meaning, so one is never used as a wrong option for another.
+# Example: Spill the beans|Let the cat out of the bag
